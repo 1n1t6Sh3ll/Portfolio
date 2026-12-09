@@ -433,7 +433,7 @@ const LEVELS = [
 const LINKS = { scholar: 'https://scholar.google.com/citations?user=O24nJhEAAAAJ', resume: 'CV.pdf', linkedin: 'https://linkedin.com/in/dakshkhurana1222/', gh1: 'https://github.com/1n1t6Sh3ll', gh2: 'https://github.com/n16htb0t', email: 'mailto:dakshkhurana1222@gmail.com' };
 const HOF = ['Dell Technologies', 'Pinterest', 'EC-Council', 'Wageningen Univ', 'Pizza Hut', 'BlueJeans', 'Careem', 'Humble Bundle', 'SAP Concur', 'Under Armour', 'Unilever', 'Viator', 'SmartThings'];
 const SKILLS = [
-  { key: 'ai',    name: 'AI & ML Research',   color: '#8b5cf6', list: ['Computer Vision', 'Video Segmentation', 'Vision-Language Models', 'LLMs', 'GNNs', 'Transformers', 'Reinforcement Learning', 'PyTorch', 'TensorFlow', 'YOLO', 'OpenCV'] },
+  { key: 'ai',    name: 'AI & ML Research',   color: '#8b5cf6', list: ['Computer Vision', 'Video Segmentation', 'Vision-Language Models', 'LLMs', 'QLoRA Fine-Tuning', 'MedGemma', 'GNNs', 'Transformers', 'Reinforcement Learning', 'PyTorch', 'TensorFlow', 'YOLO', 'OpenCV'] },
   { key: 'dev',   name: 'Software Dev',       color: '#22c55e', list: ['Python', 'C / C++', 'Java', 'JavaScript', 'React', 'Express', 'Flask', 'Flutter', 'Solidity', 'Hardhat', 'LangChain', 'AI Agents'] },
   { key: 'data',  name: 'Data & Research',    color: '#0891b2', list: ['NumPy', 'Pandas', 'scikit-learn', 'Big Data Analytics', 'SQL / NoSQL', 'Dataset Building', 'Experiment Design', 'Paper Writing'] },
   { key: 'off',   name: 'Offensive Security', color: '#ef4444', list: ['Web/Mobile/API VAPT', 'LLM Red Teaming', 'Active Directory', 'Reverse Engineering', 'Burp Suite Pro', 'Metasploit'] },
@@ -484,8 +484,8 @@ const JOBS = [
       <h3>Key skills</h3>${tags(['Bug Bounty', 'Vulnerability Research', 'Responsible Disclosure', 'Web Application Security'])}` },
 ];
 const RESEARCH = [
-  ['Aerial threat detection', 'PAPER IN PROGRESS', '#0ea5e9', 'Deep-learning video segmentation for detecting aerial threats.'],
-  ['Melanoma diagnosis with LVLMs', 'PAPER IN PROGRESS', '#0ea5e9', 'Large vision-language models for melanoma skin-cancer diagnosis (Fall 2026).'],
+  ['Bird & UAV detection (aerial threats)', 'PRESENTING DEC 9', '#ef4444', 'Intelligent video segmentation for detecting birds and UAVs with an AI-driven model. Presenting at IEEE ABC 2026 with Gabriel Mojica.'],
+  ['MelReport-4B: melanoma reports', 'PRESENTING DEC 9', '#ef4444', 'Melanoma reports from a QLoRA-tuned MedGemma vision-language model using skin phenotype. Presenting at IEEE ABC 2026.'],
   ['River ice from satellite imagery', 'ONGOING', '#0ea5e9', 'Modeling ice formation over narrow river channels from satellite data.'],
   ['Breast cancer treatment response', 'SUBMITTED', '#f5b301', 'Interpretable concept-bottleneck VLM that predicts treatment response from breast DCE-MRI.'],
 ];
@@ -495,6 +495,11 @@ const PAPERS = [
   ['Review on Video Segmentation for Sustainability', '<b>D. Khurana</b>, H. Mittal, O. Joseph, A. Vatsa · IEEE ISEC, Princeton · 2026', 'PUBLISHED', '#16a34a'],
   ['Interpretable Concept-Bottleneck Vision-Language Model Predicts Pathologic Complete Response From Longitudinal Breast DCE-MRI', 'C.N. Li, <b>D. Khurana</b>, T. Maldjian, T. Duong · npj Digital Medicine (Springer) · preprint on Research Square · 2026', 'UNDER REVIEW', '#f5b301', 'https://doi.org/10.21203/rs.3.rs-11040164/v1'],
   ['Meta-Analysis on Image Classification Using GNN', 'M. Patel, <b>D. Khurana</b>, L. Mancinelli, A. Vatsa · MDPI · preprint on Research Square · 2026 · cited by 1', 'UNDER REVIEW', '#f5b301', 'https://doi.org/10.21203/rs.3.rs-9817473/v1'],
+];
+// Conference presentations
+const TALKS = [
+  ['MelReport-4B: Melanoma Reports with QLoRA-tuned MedGemma using Skin Phenotype', '<b>D. Khurana</b>', '3rd IEEE Summit on Applied AI for Bioinformatics and Cybersecurity (ABC) · Dec 9, 2026'],
+  ['Intelligent Video Segmentation for Birds and UAV Detection using AI-Driven Model', '<b>D. Khurana</b>, G. Mojica', '3rd IEEE Summit on Applied AI for Bioinformatics and Cybersecurity (ABC) · Dec 9, 2026'],
 ];
 const ARTICLES = [
   ['Is Your AI Assistant Leaking Secrets?', 'Bright Security', 'Feb 2026', 'https://brightsec.com/blog/is-your-ai-assistant-leaking-secrets-a-look-at-data-exfiltration-in-code-generation/'],
@@ -523,6 +528,7 @@ const AWARDS = [['Finalist', 'HSI Battle of Brains, Texas', 'Sep 2026'], ['Top 5
   ['2nd place', 'Technovation', 'Dec 2022'], ['1st place', 'Smart Punjab Hackathon', 'Nov 2022'], ['1st place', 'US Air Force Steganography CTF', 'Nov 2020'], ['2nd place', 'Agritech Hackathon', 'Nov 2020']];
 const EVENTS = [['IoT Hacking talk with Omkar Mali', '2026-11-25', 'ORGANIZER'], ['GAP 0.1: AI-Driven Software Development', '2026-11-18', 'ORGANIZER'],
   ['IEEE AI 6.0 Workshop, FDU', '2026-10-14', 'ATTENDEE'], ['IEEE ISAIA 2026, Montclair State University', '2026-06-01', 'AUTHOR'], ['IEEE ISEC 2026, Princeton University', '2026-03-01', 'AUTHOR'],
+  ['3rd IEEE ABC Summit: presenting MelReport-4B and bird/UAV video segmentation', '2026-12-09', 'SPEAKER'],
   ['IEEE Summit on Applied AI for Bioinformatics & Cybersecurity', '2025-12-09', 'SPEAKER'], ['Academic Conference on Africa, UN Headquarters', '2025-12-01', 'DELEGATE'],
   ['GlobalMindED / FSUN, UN Headquarters', '2025-10-20', 'DELEGATE'], ['Nullcon & Seasides, Goa', '2023-09-25', 'ATTENDEE'], ['BSides Bangalore, Delhi & Ahmedabad', '2023-06-01', 'ATTENDEE'],
   ['DEF CON Delhi (9111)', '2022-08-06', 'ATTENDEE'], ['Harvard US-India Initiative', '2021-02-05', 'DELEGATE']];
@@ -577,9 +583,10 @@ const AREAS = [
     kicker: 'Certifications & awards', head: 'Trophy Vault', meta: `${CERTS.length} certifications · ${AWARDS.length} competition results`,
     body: () => `<h3>Certifications</h3>${rows(CERTS)}<h3>Competitions</h3>${rows(AWARDS.map(([r, n, d]) => [`<b>${r}</b> · ${n}`, d]))}` },
   { id: 'library', name: 'The Library', color: '#0891b2', c: [86, -22], r: 20,
-    kicker: 'Publications', head: 'The Library', meta: `${PAPERS.length} research papers · 6 citations · ${ARTICLES.length} articles · click a book to open it`,
+    kicker: 'Publications', head: 'The Library', meta: `${PAPERS.length} research papers · ${TALKS.length} conference talks · ${ARTICLES.length} articles · click a book to open it`,
     body: () => `<div class="links" style="margin-top:0"><a class="primary" href="${LINKS.scholar}" target="_blank">Google Scholar profile ↗</a></div>
       <h3>Research papers</h3>${PAPERS.map(([t, a, s, c, u]) => item(t, badge(s, c), a, u ? `<a href="${u}" target="_blank">Read the preprint (DOI) ↗</a>` : `<a href="${LINKS.scholar}" target="_blank">View on Google Scholar ↗</a>`)).join('')}
+      <h3>Conference presentations</h3>${TALKS.map(([t, a, v]) => item(t, badge('PRESENTING DEC 9', '#ef4444'), `${a} · ${v}`)).join('')}
       <h3>Articles</h3>${ARTICLES.map(([t, w, d, u]) => item(t, `<span>${d}</span>`, w, `<a href="${u}" target="_blank">Read the article ↗</a>`)).join('')}` },
   { id: 'hof', name: 'Hall of Fame', color: '#d4a017', c: [-62, 64], r: 20,
     kicker: 'Security Hall of Fame', head: 'Hall of Fame', meta: 'Recognized by 40+ organizations for responsible disclosure',
