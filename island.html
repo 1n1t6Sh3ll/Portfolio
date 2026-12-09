@@ -448,37 +448,37 @@ const item = (t, right, p = '', extra = '') => `<div class="item"><div class="it
 const JOBS = [
   { id: 'bright', date: 'Jul 2024 — Aug 2025', role: 'Penetration Tester', org: 'Bright Security · San Rafael, CA · Full-time', color: '#ef4444', line: 'VAPT on LLMs, web, mobile & cloud',
     body: () => `<p>End-to-end offensive security testing at an application security company.</p>
-      ${ul(['Performed <b>VAPT</b> on <b>LLM</b> features and on <b>web</b>, <b>mobile</b>, <b>cloud</b>, <b>thick-client</b> and internal applications.',
-            'Mapped <b>AWS infrastructure</b> and delivered recommendations that strengthened <b>cloud security posture</b>.',
-            'Partnered with engineering teams from finding to fix (<b>vulnerability remediation</b>), and contributed to internal <b>security research tooling</b>.',
-            'Presented <b>technical findings</b> to technical and business <b>stakeholders</b> and supported client onboarding.'])}
-      <h3>Key skills</h3>${tags(['Penetration Testing', 'VAPT', 'LLM Security', 'Web & Mobile AppSec', 'AWS Cloud Security', 'Vulnerability Management', 'Security Reporting'])}` },
+      ${ul(['Performed <b>VAPT</b> on <b>LLM</b> features and on web, mobile, cloud, thick-client and internal applications.',
+            'Mapped <b>AWS infrastructure</b> and delivered recommendations that strengthened cloud security posture.',
+            'Partnered with engineering teams from finding to fix (vulnerability remediation), and contributed to internal security research tooling.',
+            'Presented technical findings to technical and business stakeholders and supported client onboarding.'])}
+      <h3>Key skills</h3>${tags(['Penetration Testing', 'VAPT', 'LLM Security', 'AWS Cloud Security'])}` },
   { id: 'fdu', date: 'Sep 2025 — Present', role: 'Research & Teaching', org: 'Fairleigh Dickinson University · Teaneck, NJ · 3 roles', color: '#8b5cf6', line: '2 research roles + Teaching Assistant',
     body: () => {
-      const role = (color, title, org, when, points) => `<div class="role" style="--rc:${color}"><div class="rt"><b>${title}</b><span>${when}</span></div><div class="ro">${org}</div>${ul(points)}</div>`;
+      const role = (color, title, org, when, points) => `<div class="role" style="--rc:${color}"><div class="rt">${title}<span>${when}</span></div><div class="ro">${org}</div>${ul(points)}</div>`;
       return `<p>Three part-time roles at FDU, held alongside my M.S.</p>
       ${role('#8b5cf6', 'Research Assistant (Volunteer)', 'DeepChain Lab · Supervisor: Dr. Avimanyou Vatsa', 'SEP 2025 — NOW', [
-        'Apply <b>deep learning</b> to <b>video segmentation</b> and <b>object tracking</b>, contributing to <b>paper submissions</b>.',
-        'Develop <b>graph neural network (GNN)</b> models for <b>skin-cancer image classification</b>.'])}
+        'Apply deep learning to <b>video segmentation</b> and object tracking, contributing to paper submissions.',
+        'Develop <b>graph neural network (GNN)</b> models for skin-cancer image classification.'])}
       ${role('#0891b2', 'Research Assistant', 'Satellite AI · Hybrid · Supervisor: Dr. Naira Chaouch', 'FEB 2026 — NOW', [
-        'Apply <b>deep learning</b> to <b>satellite imagery</b> to model ice formation over narrow water channels.',
-        '<b>Design experiments</b> and <b>optimize models</b> through algorithm development and <b>geospatial analysis</b>.'])}
+        'Apply deep learning to <b>satellite imagery</b> to model ice formation over narrow water channels.',
+        'Design experiments and optimize models through algorithm development and geospatial analysis.'])}
       ${role('#16a34a', 'Teaching Assistant', 'Computer Science · Hybrid', 'AUG 2026 — NOW', [
-        'Evaluate coursework for <b>Database Systems</b> (CSCI 3268/6623), <b>Advanced Database Systems</b> (CSCI 3351/7781) and <b>Firewall & IDS</b> (CSCI 3345/6873).',
-        'Earlier term (Jan — Mar 2026): graded CSCI 3410, INFO 4410 and CSCI 6738 (<b>Cybersecurity</b>).'])}
-      <h3>Key skills</h3>${tags(['Deep Learning', 'Computer Vision', 'GNNs', 'Video Segmentation', 'Vision-Language Models', 'Medical Imaging', 'Geospatial AI', 'Research Publications', 'Teaching'])}
+        'Evaluate coursework for Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and Firewall & IDS (CSCI 3345/6873).',
+        'Earlier term (Jan — Mar 2026): graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).'])}
+      <h3>Key skills</h3>${tags(['Computer Vision', 'GNNs', 'Vision-Language Models', 'Medical Imaging'])}
       <p style="margin-top:12px;font-size:13px">Research details are in the <b>Research Lab</b>; papers are in <b>The Library</b>.</p>`; } },
   { id: 'vtf', date: 'Nov 2023 — Jan 2024', role: 'Cloud Security Intern', org: 'Virtually Testing Foundation · California', color: '#0ea5e9', line: 'AWS & Azure threat detection',
     body: () => `<p>Cloud security internship focused on detection, monitoring and misconfiguration review.</p>
-      ${ul(['Assessed <b>AWS</b> and <b>Azure</b> environments using <b>CloudTrail</b>, <b>CloudWatch</b>, <b>Cognito</b>, <b>Azure AD</b> and <b>Microsoft Sentinel</b>.',
-            'Identified <b>cloud misconfigurations</b> and supported <b>remediation</b>, <b>threat detection</b> and ongoing <b>security monitoring</b>.'])}
-      <h3>Key skills</h3>${tags(['AWS Security', 'Azure Security', 'Microsoft Sentinel (SIEM)', 'Cloud Monitoring', 'Threat Detection'])}` },
+      ${ul(['Assessed AWS and Azure environments using CloudTrail, CloudWatch, Cognito, Azure AD and <b>Microsoft Sentinel</b>.',
+            'Identified cloud misconfigurations and supported remediation, <b>threat detection</b> and ongoing security monitoring.'])}
+      <h3>Key skills</h3>${tags(['AWS Security', 'Azure Security', 'Microsoft Sentinel (SIEM)', 'Threat Detection'])}` },
   { id: 'bugcrowd', date: 'Mar 2022 — Aug 2025', role: 'Security Researcher', org: 'Bugcrowd · Remote · Freelance', color: '#f97316', line: 'Bug bounty hunting · 40+ Halls of Fame',
     body: () => `<p>Independent bug bounty research on public and private programs.</p>
-      ${ul(['Found and <b>responsibly disclosed vulnerabilities</b> in production <b>web applications</b> and <b>APIs</b>.',
-            'Wrote clear <b>reproduction steps</b> and <b>impact reports</b> that teams could act on quickly.',
-            'Recognized in the <b>Security Hall of Fame</b> of <b>40+ organizations</b>, including Dell, Pinterest and EC-Council.'])}
-      <h3>Key skills</h3>${tags(['Bug Bounty', 'Vulnerability Research', 'Responsible Disclosure', 'Web Application Security', 'Ethical Hacking'])}` },
+      ${ul(['Found and <b>responsibly disclosed vulnerabilities</b> in production web applications and APIs.',
+            'Wrote clear reproduction steps and impact reports that teams could act on quickly.',
+            'Recognized in the Security Hall of Fame of <b>40+ organizations</b>, including Dell, Pinterest and EC-Council.'])}
+      <h3>Key skills</h3>${tags(['Bug Bounty', 'Vulnerability Research', 'Responsible Disclosure', 'Web Application Security'])}` },
 ];
 const RESEARCH = [
   ['Aerial threat detection', 'PAPER IN PROGRESS', '#0ea5e9', 'Deep-learning video segmentation for detecting aerial threats.'],
