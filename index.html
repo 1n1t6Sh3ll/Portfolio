@@ -86,6 +86,11 @@
         
         .hidden { display: none; }
 
+        /* Recruiter keywords: highlighted terms + skill tags per job */
+        .kw { color: #f1f5f2; font-weight: 600; background: rgba(0, 255, 65, 0.09); padding: 0 3px; border-radius: 3px; }
+        .skill-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+        .skill-chips span { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35); background: rgba(34, 197, 94, 0.06); padding: 2px 8px; border-radius: 4px; }
+
         /* CERT LIST FIX: Enforce padding and flex for alignment */
         .cert-list-item {
             display: flex;
@@ -221,12 +226,13 @@
                     </div>
                     <p class="text-sm text-gray-400 font-mono mb-3">Bright Security | San Rafael, CA</p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1">
-                        <li>Conducted comprehensive VAPT across client and internal applications (LLMs, web, mobile, cloud, thick client).</li>
-                        <li>Mapped AWS infrastructure and implemented recommendations to strengthen product and cloud security posture.</li>
-                        <li>Conducted internal security testing and audited cloud infrastructure to identify and remediate misconfigurations, risks, and vulnerabilities, enhancing overall security posture.</li>
-                        <li>Actively contributed to internal security research and tool development, enhancing the efficiency and effectiveness of in-house security solutions.</li>
-                        <li>Effectively communicated technical findings to technical and non-technical stakeholders, improving reporting quality, onboarding new clients, and strengthening relationships with existing ones.</li>
+                        <li>Conducted comprehensive <span class="kw">VAPT</span> across client and internal applications (<span class="kw">LLMs</span>, <span class="kw">web</span>, <span class="kw">mobile</span>, <span class="kw">cloud</span>, <span class="kw">thick client</span>).</li>
+                        <li>Mapped <span class="kw">AWS infrastructure</span> and implemented recommendations to strengthen product and <span class="kw">cloud security posture</span>.</li>
+                        <li>Conducted internal <span class="kw">security testing</span> and <span class="kw">audited cloud infrastructure</span> to identify and <span class="kw">remediate misconfigurations</span>, risks, and <span class="kw">vulnerabilities</span>.</li>
+                        <li>Contributed to internal <span class="kw">security research</span> and <span class="kw">tool development</span>, improving the efficiency of in-house security solutions.</li>
+                        <li>Communicated <span class="kw">technical findings</span> to technical and non-technical <span class="kw">stakeholders</span>, improving <span class="kw">reporting</span> quality and supporting <span class="kw">client onboarding</span>.</li>
                     </ul>
+                    <div class="skill-chips"><span>Penetration Testing</span><span>VAPT</span><span>LLM Security</span><span>Web &amp; Mobile AppSec</span><span>AWS Cloud Security</span><span>Vulnerability Management</span><span>Security Reporting</span></div>
                 </div>
 
                 <!-- Job 0: Fairleigh Dickinson University (3 roles) -->
@@ -240,23 +246,24 @@
 
                     <p class="text-sm text-white font-semibold">Research Assistant (Volunteer) · DeepChain Lab <span class="font-mono text-xs text-gray-500 ml-2">Sep. 2025 — Present</span></p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1 mb-4">
-                        <li>Applying deep learning to video segmentation and object tracking, contributing to research paper submissions.</li>
-                        <li>Developing graph neural network (GNN) models for skin cancer image classification, bridging computer vision and medical AI.</li>
-                        <li>Now extending into aerial-threat detection with video segmentation and LVLMs for melanoma (papers in progress).</li>
+                        <li>Applying <span class="kw">deep learning</span> to <span class="kw">video segmentation</span> and <span class="kw">object tracking</span>, contributing to <span class="kw">research paper submissions</span>.</li>
+                        <li>Developing <span class="kw">graph neural network (GNN)</span> models for <span class="kw">skin cancer image classification</span>, bridging <span class="kw">computer vision</span> and <span class="kw">medical AI</span>.</li>
+                        <li>Now extending into <span class="kw">aerial-threat detection</span> with video segmentation and <span class="kw">LVLMs</span> for melanoma (papers in progress).</li>
                     </ul>
 
                     <p class="text-sm text-white font-semibold">Research Assistant · Satellite AI <span class="font-mono text-xs text-gray-500 ml-2">Feb. 2026 — Present · Hybrid</span></p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1 mb-4">
-                        <li>Applied deep learning to satellite imagery to model ice formation dynamics over narrow water channels.</li>
-                        <li>Designed experiments and optimized model performance through algorithm development and geospatial data analysis.</li>
+                        <li>Applied <span class="kw">deep learning</span> to <span class="kw">satellite imagery</span> to model ice formation dynamics over narrow water channels.</li>
+                        <li><span class="kw">Designed experiments</span> and <span class="kw">optimized model performance</span> through algorithm development and <span class="kw">geospatial data analysis</span>.</li>
                     </ul>
 
                     <p class="text-sm text-white font-semibold">Teaching Assistant <span class="font-mono text-xs text-gray-500 ml-2">Jan. — Mar. 2026 · Aug. 2026 — Present</span></p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1">
-                        <li>Evaluate coursework for undergraduate &amp; graduate Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and Firewall &amp; IDS (CSCI 3345/6873).</li>
-                        <li>Spring 2026: graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).</li>
+                        <li>Evaluate coursework for undergraduate &amp; graduate <span class="kw">Database Systems</span> (CSCI 3268/6623), <span class="kw">Advanced Database Systems</span> (CSCI 3351/7781) and <span class="kw">Firewall &amp; IDS</span> (CSCI 3345/6873).</li>
+                        <li>Spring 2026: graded CSCI 3410, INFO 4410 and CSCI 6738 (<span class="kw">Cybersecurity</span>).</li>
                     </ul>
                     <p class="text-xs text-gray-500 mt-3">Also co-author on a concept-bottleneck vision-language model for breast DCE-MRI (submitted, npj Digital Medicine).</p>
+                    <div class="skill-chips"><span>Deep Learning</span><span>Computer Vision</span><span>GNNs</span><span>Video Segmentation</span><span>Vision-Language Models</span><span>Medical Imaging</span><span>Geospatial AI</span><span>Research Publications</span><span>Teaching</span></div>
                 </div>
 
                 <!-- Job 2: Security Researcher (Freelance) -->
@@ -268,9 +275,11 @@
                     </div>
                     <p class="text-sm text-gray-400 font-mono mb-3">Bugcrowd | Remote, UK</p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1">
-                        <li>Actively participated in bug bounty programs, showcasing expertise in identifying and responsibly disclosing vulnerabilities.</li>
-                        <li>Strengthened technical skills and deepened understanding of cybersecurity through hands-on engagement in ethical hacking practices.</li>
+                        <li>Participated in <span class="kw">bug bounty programs</span>, identifying and <span class="kw">responsibly disclosing vulnerabilities</span> in production systems.</li>
+                        <li>Recognized in the <span class="kw">Security Hall of Fame</span> of <span class="kw">40+ organizations</span>, including Dell Technologies, Pinterest and EC-Council.</li>
+                        <li>Built hands-on <span class="kw">offensive security</span> and <span class="kw">ethical hacking</span> skills through real-world <span class="kw">vulnerability research</span>.</li>
                     </ul>
+                    <div class="skill-chips"><span>Bug Bounty</span><span>Vulnerability Research</span><span>Responsible Disclosure</span><span>Web Application Security</span><span>Ethical Hacking</span></div>
                 </div>
 
                 <!-- Job 3: Core Team Member -->
@@ -282,9 +291,11 @@
                     </div>
                     <p class="text-sm text-gray-400 font-mono mb-3">AutoSecurityy | India</p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1">
-                        <li>Conducted in-depth research on emerging automobile security threats and industry trends to inform strategic initiatives and content creation.</li>
-                        <li>Created targeted educational content- including articles, videos, and infographics- aimed at raising cybersecurity awareness among consumers and automotive professionals.</li>
+                        <li>Researched emerging <span class="kw">automotive security threats</span> in <span class="kw">connected vehicle</span> systems and industry trends to inform strategy and content.</li>
+                        <li>Created articles, videos and infographics (<span class="kw">technical writing</span>) raising <span class="kw">cybersecurity awareness</span> among consumers and automotive professionals.</li>
+                        <li>Supported <span class="kw">industry events</span> and <span class="kw">community engagement</span>, turning complex security research into accessible formats.</li>
                     </ul>
+                    <div class="skill-chips"><span>Automotive Security</span><span>Connected Vehicles</span><span>Threat Research</span><span>Technical Writing</span><span>Security Awareness</span><span>Community Outreach</span></div>
                 </div>
                 
 
@@ -297,9 +308,11 @@
                     </div>
                     <p class="text-sm text-gray-400 font-mono mb-3">Virtually Testing Foundation | CA</p>
                     <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1">
-                        <li>Utilized AWS CloudTrail, CloudWatch, AWS Cognito, Azure Active Directory, and Microsoft Sentinel to secure cloud infrastructures.</li>
-                        <li>Participated in practical labs, gaining hands-on experience in threat detection and mitigation while developing strong soft skills.</li>
+                        <li>Used <span class="kw">AWS CloudTrail</span>, <span class="kw">CloudWatch</span>, <span class="kw">AWS Cognito</span>, <span class="kw">Azure Active Directory</span> and <span class="kw">Microsoft Sentinel</span> to secure cloud infrastructure.</li>
+                        <li>Identified <span class="kw">cloud misconfigurations</span> and supported <span class="kw">remediation</span> and ongoing <span class="kw">security monitoring</span>.</li>
+                        <li>Gained hands-on experience in <span class="kw">threat detection</span> and <span class="kw">mitigation</span> through practical labs.</li>
                     </ul>
+                    <div class="skill-chips"><span>AWS Security</span><span>Azure Security</span><span>Microsoft Sentinel (SIEM)</span><span>Cloud Monitoring</span><span>Threat Detection</span></div>
                 </div>
             </div>
         </section>
