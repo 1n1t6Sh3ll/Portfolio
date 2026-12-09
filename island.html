@@ -137,6 +137,9 @@
   .role .rt span { flex: none; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; color: #fff; background: var(--rc); padding: 3px 8px; border-radius: 99px; white-space: nowrap; }
   .role .ro { font-size: 13px; color: var(--ink-3); margin: 2px 0 8px; }
   .role ul { margin-top: 0; }
+  .role .tags span { background: color-mix(in srgb, var(--rc) 12%, white); color: var(--ink); }
+  .role li b { background: color-mix(in srgb, var(--rc) 15%, transparent); }
+  .role li::before { background: var(--rc); }
   .challenge { margin-top: 16px; padding: 11px 13px; border-radius: 12px; background: rgba(31,36,48,.05); border-left: 4px solid var(--c); font-size: 13.5px; color: var(--ink); line-height: 1.5; }
   .challenge b { font-family: 'JetBrains Mono', monospace; font-size: 11px; display: block; color: var(--c); }
 
@@ -455,18 +458,18 @@ const JOBS = [
       <h3>Key skills</h3>${tags(['Penetration Testing', 'VAPT', 'LLM Security', 'AWS Cloud Security'])}` },
   { id: 'fdu', date: 'Sep 2025 — Present', role: 'Research & Teaching', org: 'Fairleigh Dickinson University · Teaneck, NJ · 3 roles', color: '#8b5cf6', line: '2 research roles + Teaching Assistant',
     body: () => {
-      const role = (color, title, org, when, points) => `<div class="role" style="--rc:${color}"><div class="rt">${title}<span>${when}</span></div><div class="ro">${org}</div>${ul(points)}</div>`;
+      const role = (color, title, org, when, points, skills) => `<div class="role" style="--rc:${color}"><div class="rt"><b>${title}</b><span>${when}</span></div><div class="ro">${org}</div>${ul(points)}${skills ? tags(skills) : ''}</div>`;
       return `<p>Three part-time roles at FDU, held alongside my M.S.</p>
       ${role('#8b5cf6', 'Research Assistant (Volunteer)', 'DeepChain Lab · Supervisor: Dr. Avimanyou Vatsa', 'SEP 2025 — NOW', [
         'Apply deep learning to <b>video segmentation</b> and object tracking, contributing to paper submissions.',
-        'Develop <b>graph neural network (GNN)</b> models for skin-cancer image classification.'])}
+        'Develop <b>graph neural network (GNN)</b> models for skin-cancer image classification.'], ['Computer Vision', 'Video Segmentation', 'GNNs', 'Medical Imaging'])}
       ${role('#0891b2', 'Research Assistant', 'Satellite AI · Hybrid · Supervisor: Dr. Naira Chaouch', 'FEB 2026 — NOW', [
         'Apply deep learning to <b>satellite imagery</b> to model ice formation over narrow water channels.',
-        'Design experiments and optimize models through algorithm development and geospatial analysis.'])}
+        'Design experiments and optimize models through algorithm development and geospatial analysis.',
+        'Work with satellite imagery, radiation and sensor data, applying deep learning and computer vision.'], ['Deep Learning', 'Satellite Imagery', 'Computer Vision', 'Radiation Data', 'Sensor Data'])}
       ${role('#16a34a', 'Teaching Assistant', 'Computer Science · Hybrid', 'AUG 2026 — NOW', [
         'Evaluate coursework for Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and Firewall & IDS (CSCI 3345/6873).',
-        'Earlier term (Jan — Mar 2026): graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).'])}
-      <h3>Key skills</h3>${tags(['Computer Vision', 'GNNs', 'Vision-Language Models', 'Medical Imaging'])}
+        'Earlier term (Jan — Mar 2026): graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).'], ['Database Systems', 'Firewall & IDS', 'Cybersecurity', 'Teaching'])}
       <p style="margin-top:12px;font-size:13px">Research details are in the <b>Research Lab</b>; papers are in <b>The Library</b>.</p>`; } },
   { id: 'vtf', date: 'Nov 2023 — Jan 2024', role: 'Cloud Security Intern', org: 'Virtually Testing Foundation · California', color: '#0ea5e9', line: 'AWS & Azure threat detection',
     body: () => `<p>Cloud security internship focused on detection, monitoring and misconfiguration review.</p>

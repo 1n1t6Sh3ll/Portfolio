@@ -88,6 +88,9 @@
 
         /* Recruiter keywords: highlighted terms + skill tags per job */
         .kw { color: #f1f5f2; font-weight: 600; background: rgba(0, 255, 65, 0.09); padding: 0 3px; border-radius: 3px; }
+        .fdu-role { border: 1px solid rgba(255,255,255,0.08); border-left: 3px solid var(--rc); background: rgba(255,255,255,0.02); border-radius: 6px; padding: 12px 14px; }
+        .fdu-role .skill-chips span { color: var(--rc); border-color: color-mix(in srgb, var(--rc) 40%, transparent); background: color-mix(in srgb, var(--rc) 8%, transparent); }
+        .fdu-role .kw { background: color-mix(in srgb, var(--rc) 16%, transparent); }
         .skill-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
         .skill-chips span { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35); background: rgba(34, 197, 94, 0.06); padding: 2px 8px; border-radius: 4px; }
 
@@ -238,34 +241,54 @@
                 <!-- Job 0: Fairleigh Dickinson University (3 roles) -->
                 <div class="relative">
                     <div class="absolute -left-[37px] top-1.5 w-3 h-3 bg-[#050505] border-2 border-green-500 rounded-full"></div>
-                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
-                        <h3 class="text-xl font-bold text-white">Research &amp; Teaching · 3 roles</h3>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
+                        <h3 class="text-xl font-bold text-white">Fairleigh Dickinson University</h3>
                         <span class="font-mono text-xs text-green-400">Sep. 2025 — Present</span>
                     </div>
-                    <p class="text-sm text-gray-400 font-mono mb-4">Fairleigh Dickinson University | Teaneck, NJ · Part-time</p>
-
-                    <p class="text-sm text-white font-semibold">Research Assistant (Volunteer) · DeepChain Lab <span class="font-mono text-xs text-gray-500 ml-2">Sep. 2025 — Present</span></p>
-                    <p class="text-xs text-gray-500 font-mono">Supervisor: Dr. Avimanyou Vatsa</p>
-                    <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1 mb-4">
-                        <li>Applying deep learning to <span class="kw">video segmentation</span> and object tracking, contributing to research paper submissions.</li>
-                        <li>Developing <span class="kw">graph neural network (GNN)</span> models for skin cancer image classification, bridging computer vision and medical AI.</li>
-                        <li>Now extending into aerial-threat detection with video segmentation and <span class="kw">LVLMs</span> for melanoma (papers in progress).</li>
-                    </ul>
-
-                    <p class="text-sm text-white font-semibold">Research Assistant · Satellite AI <span class="font-mono text-xs text-gray-500 ml-2">Feb. 2026 — Present · Hybrid</span></p>
-                    <p class="text-xs text-gray-500 font-mono">Supervisor: Dr. Naira Chaouch</p>
-                    <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1 mb-4">
-                        <li>Applied deep learning to <span class="kw">satellite imagery</span> to model ice formation dynamics over narrow water channels.</li>
-                        <li>Designed experiments and optimized model performance through algorithm development and geospatial data analysis.</li>
-                    </ul>
-
-                    <p class="text-sm text-white font-semibold">Teaching Assistant <span class="font-mono text-xs text-gray-500 ml-2">Jan. — Mar. 2026 · Aug. 2026 — Present</span></p>
-                    <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-1">
-                        <li>Evaluate coursework for undergraduate &amp; graduate Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and Firewall &amp; IDS (CSCI 3345/6873).</li>
-                        <li>Spring 2026: graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).</li>
-                    </ul>
+                    <p class="text-sm text-gray-400 font-mono mb-3">Teaneck, NJ · 3 part-time roles: 2 research, 1 teaching</p>
+                    <div class="space-y-3">
+                        <div class="fdu-role" style="--rc:#a78bfa">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-1">
+                                <p class="text-base text-white font-bold">Research Assistant (Volunteer)</p>
+                                <span class="font-mono text-xs" style="color:#a78bfa">Sep. 2025 — Present</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-mono">DeepChain Lab</p>
+                            <p class="text-xs text-gray-500 font-mono mt-0.5">Supervisor: Dr. Avimanyou Vatsa</p>
+                            <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-2">
+                                <li>Applying deep learning to <span class="kw">video segmentation</span> and object tracking, contributing to research paper submissions.</li>
+                                <li>Developing <span class="kw">graph neural network (GNN)</span> models for skin cancer image classification, bridging computer vision and medical AI.</li>
+                                <li>Now extending into aerial-threat detection and LVLMs for melanoma (papers in progress).</li>
+                            </ul>
+                            <div class="skill-chips"><span>Computer Vision</span><span>Video Segmentation</span><span>GNNs</span><span>Medical Imaging</span></div>
+                        </div>
+                        <div class="fdu-role" style="--rc:#22d3ee">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-1">
+                                <p class="text-base text-white font-bold">Research Assistant</p>
+                                <span class="font-mono text-xs" style="color:#22d3ee">Feb. 2026 — Present</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-mono">Satellite AI · Hybrid</p>
+                            <p class="text-xs text-gray-500 font-mono mt-0.5">Supervisor: Dr. Naira Chaouch</p>
+                            <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-2">
+                                <li>Applied deep learning to <span class="kw">satellite imagery</span> to model ice formation dynamics over narrow water channels.</li>
+                                <li>Work with satellite imagery, radiation and sensor data, applying deep learning and computer vision.</li>
+                                <li>Designed experiments and optimized model performance through algorithm development and geospatial data analysis.</li>
+                            </ul>
+                            <div class="skill-chips"><span>Deep Learning</span><span>Satellite Imagery</span><span>Computer Vision</span><span>Radiation Data</span><span>Sensor Data</span></div>
+                        </div>
+                        <div class="fdu-role" style="--rc:#4ade80">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-1">
+                                <p class="text-base text-white font-bold">Teaching Assistant</p>
+                                <span class="font-mono text-xs" style="color:#4ade80">Aug. 2026 — Present · Jan. — Mar. 2026</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-mono">Computer Science · Hybrid</p>
+                            <ul class="list-disc list-outside ml-4 text-gray-400 text-sm space-y-1 mt-2">
+                                <li>Evaluate coursework for undergraduate &amp; graduate Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and <span class="kw">Firewall &amp; IDS</span> (CSCI 3345/6873).</li>
+                                <li>Spring 2026: graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).</li>
+                            </ul>
+                            <div class="skill-chips"><span>Database Systems</span><span>Firewall &amp; IDS</span><span>Cybersecurity</span><span>Teaching</span></div>
+                        </div>
+                    </div>
                     <p class="text-xs text-gray-500 mt-3">Also co-author on a concept-bottleneck vision-language model for breast DCE-MRI (submitted, npj Digital Medicine).</p>
-                    <div class="skill-chips"><span>Computer Vision</span><span>GNNs</span><span>Vision-Language Models</span><span>Medical Imaging</span></div>
                 </div>
 
                 <!-- Job 2: Security Researcher (Freelance) -->
