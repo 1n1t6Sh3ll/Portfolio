@@ -443,8 +443,14 @@ const rows = a => `<div class="rows">${a.map(([l, r]) => `<div><span>${l}</span>
 const badge = (t, c) => `<span class="badge" style="--b:${c}">${t}</span>`;
 const item = (t, right, p = '', extra = '') => `<div class="item"><div class="item-top"><b>${t}</b>${right}</div>${p ? `<p>${p}</p>` : ''}${extra}</div>`;
 
-// Career Road gates, newest first (south → north)
+// Career Road gates (south → north): Penetration Tester first, then FDU, then earlier roles
 const JOBS = [
+  { id: 'bright', date: 'Jul 2024 — Aug 2025', role: 'Penetration Tester', org: 'Bright Security · San Rafael, CA · Full-time', color: '#ef4444', line: 'VAPT on LLMs, web, mobile & cloud',
+    body: () => `<p>End-to-end offensive security testing at an application security company.</p>
+      ${ul(['Performed VAPT on LLM features and on web, mobile, cloud, thick-client and internal applications.',
+            'Mapped AWS infrastructure and delivered recommendations that strengthened cloud security posture.',
+            'Partnered with engineering teams from finding to fix, and contributed to internal research tooling.',
+            'Presented findings to technical and business stakeholders and supported client onboarding.'])}` },
   { id: 'fdu', date: 'Sep 2025 — Present', role: 'Research & Teaching', org: 'Fairleigh Dickinson University · Teaneck, NJ · 3 roles', color: '#8b5cf6', line: '2 research roles + Teaching Assistant',
     body: () => {
       const role = (color, title, org, when, points) => `<div class="role" style="--rc:${color}"><div class="rt"><b>${title}</b><span>${when}</span></div><div class="ro">${org}</div>${ul(points)}</div>`;
@@ -459,12 +465,6 @@ const JOBS = [
         'Evaluate coursework for Database Systems (CSCI 3268/6623), Advanced Database Systems (CSCI 3351/7781) and Firewall & IDS (CSCI 3345/6873).',
         'Earlier term (Jan — Mar 2026): graded CSCI 3410, INFO 4410 and CSCI 6738 (Cybersecurity).'])}
       <p style="margin-top:12px;font-size:13px">Research details are in the <b>Research Lab</b>; papers are in <b>The Library</b>.</p>`; } },
-  { id: 'bright', date: 'Jul 2024 — Aug 2025', role: 'Penetration Tester', org: 'Bright Security · San Rafael, CA · Full-time', color: '#ef4444', line: 'VAPT on LLMs, web, mobile & cloud',
-    body: () => `<p>End-to-end offensive security testing at an application security company.</p>
-      ${ul(['Performed VAPT on LLM features and on web, mobile, cloud, thick-client and internal applications.',
-            'Mapped AWS infrastructure and delivered recommendations that strengthened cloud security posture.',
-            'Partnered with engineering teams from finding to fix, and contributed to internal research tooling.',
-            'Presented findings to technical and business stakeholders and supported client onboarding.'])}` },
   { id: 'vtf', date: 'Nov 2023 — Jan 2024', role: 'Cloud Security Intern', org: 'Virtually Testing Foundation · California', color: '#0ea5e9', line: 'AWS & Azure threat detection',
     body: () => `<p>Cloud security internship focused on detection, monitoring and misconfiguration review.</p>
       ${ul(['Assessed AWS and Azure environments using CloudTrail, CloudWatch, Cognito, Azure AD and Microsoft Sentinel.',
@@ -542,7 +542,7 @@ const AREAS = [
     body: () => `<p>Six disciplines, one branch each. Capturing flags levels them up, and the orbs on the tree glow brighter as they grow.</p>${skillBars()}` },
   { id: 'career', name: 'Career Road', color: '#f59e0b', c: [0, -58], r: 0, flag: [0, -100], skills: { off: 3, cloud: 2, hw: 1, ai: 2, dev: 1, data: 1 },
     challenge: `Drive through all ${JOBS.length} career gates, then take the flag at the end of the road.`,
-    kicker: 'Experience', head: 'Career Road', meta: `${JOBS.length} roles, newest first. Drive north through each gate.`,
+    kicker: 'Experience', head: 'Career Road', meta: `${JOBS.length} roles, starting with penetration testing. Drive north through each gate.`,
     body: () => rows(JOBS.map(j => [`<b>${j.role}</b> · ${j.org.split(' · ')[0]}`, j.date.split(' — ')[0]])) },
   { id: 'research', name: 'Research Lab', color: '#8b5cf6', c: [52, -50], r: 22, labelAbove: true, flag: [52, -50], skills: { ai: 6, data: 3 },
     challenge: 'A drone is circling the lab. Catch it, then touch the flag on the landing pad.',
