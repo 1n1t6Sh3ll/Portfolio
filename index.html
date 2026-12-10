@@ -3,8 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daksh . | /root/portfolio</title>
-    <meta name="description" content="Personal portfolio of Daksh Khurana, AI researcher and security engineer.">
+    <title>Daksh Khurana | Offensive Security Engineer &amp; AI Researcher</title>
+    <meta name="description" content="Daksh Khurana: offensive security engineer and AI researcher. Penetration testing (VAPT), cloud security (AWS, Azure), LLM red teaming, machine learning, computer vision and medical AI research.">
+    <meta name="keywords" content="Penetration Testing, VAPT, Vulnerability Assessment, Web Application Security, Mobile Application Security, OWASP Top 10, Bug Bounty, Responsible Disclosure, Vulnerability Management, Active Directory Security, Reverse Engineering, LLM Red Teaming, Prompt Injection, AI Security, Burp Suite Pro, Metasploit, sqlmap, Machine Learning, Deep Learning, PyTorch, TensorFlow, Scikit-learn, Large Language Models (LLMs), LLM Fine-tuning, QLoRA, MedGemma, LangChain, Multi-Agent Systems, Model Context Protocol (MCP), Claude API, Computer Vision, Object Detection, YOLO, OpenCV, Video Segmentation, Graph Neural Networks (GNNs), Transformers, NLP, Medical Imaging, Satellite Imagery, Big Data Analytics, Cloud Security, AWS, AWS IAM, Amazon S3, AWS CloudTrail, Amazon CloudWatch, Amazon Cognito, Azure Security, Azure Active Directory, GCP, SIEM, Microsoft Sentinel, Splunk, Threat Detection, Security Monitoring, Network Security, Endpoint Security, Wireshark, Docker, Python, C/C++, JavaScript, SQL, NoSQL, PL/SQL, Bash, Linux, Git, React, Node.js / Express, Flask, Streamlit, Flutter, Firebase, Solidity, Hardhat, Web Scraping, Hardware Security, IoT Security, Firmware Analysis, Binwalk, Binary Exploitation, ARM Assembly, x86 Assembly, UART, JTAG, Automotive Security, CAN Bus, Modbus, RF Security, Software-Defined Radio (SDR), HackRF One, GNU Radio">
+    <link rel="canonical" href="https://dakshkhurana.vercel.app/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Daksh Khurana | Offensive Security Engineer &amp; AI Researcher">
+    <meta property="og:description" content="Daksh Khurana: offensive security engineer and AI researcher. Penetration testing (VAPT), cloud security (AWS, Azure), LLM red teaming, machine learning, computer vision and medical AI research.">
+    <meta property="og:url" content="https://dakshkhurana.vercel.app/">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Daksh Khurana", "url": "https://dakshkhurana.vercel.app/", "jobTitle": "Offensive Security Engineer & AI Researcher", "affiliation": {"@type": "CollegeOrUniversity", "name": "Fairleigh Dickinson University"}, "sameAs": ["https://linkedin.com/in/dakshkhurana1222/", "https://github.com/1n1t6Sh3ll", "https://github.com/n16htb0t", "https://scholar.google.com/citations?user=O24nJhEAAAAJ"], "knowsAbout": ["Penetration Testing", "VAPT", "Vulnerability Assessment", "Web Application Security", "Mobile Application Security", "OWASP Top 10", "Bug Bounty", "Responsible Disclosure", "Vulnerability Management", "Active Directory Security", "Reverse Engineering", "LLM Red Teaming", "Prompt Injection", "AI Security", "Burp Suite Pro", "Metasploit", "sqlmap", "Machine Learning", "Deep Learning", "PyTorch", "TensorFlow", "Scikit-learn", "Large Language Models (LLMs)", "LLM Fine-tuning", "QLoRA", "MedGemma", "LangChain", "Multi-Agent Systems", "Model Context Protocol (MCP)", "Claude API", "Computer Vision", "Object Detection", "YOLO", "OpenCV", "Video Segmentation", "Graph Neural Networks (GNNs)", "Transformers", "NLP", "Medical Imaging", "Satellite Imagery", "Big Data Analytics", "Cloud Security", "AWS", "AWS IAM", "Amazon S3", "AWS CloudTrail", "Amazon CloudWatch", "Amazon Cognito", "Azure Security", "Azure Active Directory", "GCP", "SIEM", "Microsoft Sentinel", "Splunk", "Threat Detection", "Security Monitoring", "Network Security", "Endpoint Security", "Wireshark", "Docker", "Python", "C/C++", "JavaScript", "SQL", "NoSQL", "PL/SQL", "Bash", "Linux", "Git", "React", "Node.js / Express", "Flask", "Streamlit", "Flutter", "Firebase", "Solidity", "Hardhat", "Web Scraping", "Hardware Security", "IoT Security", "Firmware Analysis", "Binwalk", "Binary Exploitation", "ARM Assembly", "x86 Assembly", "UART", "JTAG", "Automotive Security", "CAN Bus", "Modbus", "RF Security", "Software-Defined Radio (SDR)", "HackRF One", "GNU Radio"]}</script>
     <meta name="author" content="Daksh Khurana">
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Marked.js is no longer needed -->
@@ -131,6 +139,20 @@
         .case .s { --cc: #4ade80; }
         .case .i { --cc: #facc15; }
         .case .i dd { color: #e5e7eb; }
+        /* Neural Arsenal */
+        .arsenal-card { border-top: 2px solid var(--ac); }
+        .arsenal-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+        .arsenal-chips span { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #d1d5db; border: 1px solid color-mix(in srgb, var(--ac) 35%, transparent); background: color-mix(in srgb, var(--ac) 7%, transparent); padding: 3px 9px; border-radius: 4px; transition: color .15s, border-color .15s, background .15s; }
+        .arsenal-chips span:hover { color: var(--ac); border-color: var(--ac); background: color-mix(in srgb, var(--ac) 14%, transparent); }
+        /* Project cards */
+        .project-card { display: flex; flex-direction: column; border-top: 2px solid var(--pc); transition: transform .2s, border-color .2s, box-shadow .2s; }
+        .project-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--pc) 45%, transparent); }
+        .project-card h3 { line-height: 1.3; }
+        .project-date { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--pc); border: 1px solid color-mix(in srgb, var(--pc) 35%, transparent); padding: 2px 8px; border-radius: 4px; }
+        .project-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; padding-top: 4px; }
+        .project-tags span { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: #9ca3af; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); padding: 2px 7px; border-radius: 4px; }
+        .project-link { display: flex; align-items: center; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.07); font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--pc); overflow-wrap: anywhere; }
+        .project-card:hover .project-link { text-decoration: underline; }
     </style>
 </head>
 <body class="antialiased relative">
@@ -168,7 +190,7 @@
             <p class="font-mono text-green-500 text-sm mb-4">
                 > INITIALIZING SECURE SESSION... <span class="text-white">OK</span>
             </p>
-            <h1 class="text-4xl md:text-6xl font-bold text-white tracking-tighter mb-6">
+            <h1 class="text-5xl md:text-[4.25rem] md:leading-none font-bold text-white tracking-tighter mb-6">
                 Daksh Khurana
             </h1>
             <div class="text-xl md:text-2xl text-gray-400 font-light max-w-2xl leading-relaxed">
@@ -358,48 +380,52 @@
                 <span class="font-mono text-xs text-gray-500 hidden md:block">/etc/skills</span>
             </div>
 
-            <div class="grid md:grid-cols-4 gap-8 text-sm">
-                <div>
-                    <h4 class="font-mono text-red-400 mb-4 border-b border-red-500/20 pb-1">OFFENSIVE</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li>Web/Mobile VAPT</li>
-                        <li>Active Directory</li>
-                        <li>Burp Suite Pro, Metasploit, Sqlmap</li>
-                        <li>Vulnerability Management</li>
-                        <li>LLM Red Teaming, Reverse Engineering</li>
-                    </ul>
+            <p class="text-gray-400 text-sm mb-6 max-w-3xl">Offensive security engineer and AI researcher: penetration testing, cloud security and LLM red teaming, plus machine learning research in computer vision and medical AI.</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-6 gap-5">
+                <div class="arsenal-card terminal-box p-5 lg:col-span-3" style="--ac: #f87171">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
+                            <i data-lucide="crosshair" class="w-4 h-4"></i> Offensive Security
+                        </h3>
+                        <span class="font-mono text-[10px] text-gray-600">/opt/offensive · 17</span>
+                    </div>
+                    <div class="arsenal-chips"><span>Penetration Testing</span><span>VAPT</span><span>Vulnerability Assessment</span><span>Web Application Security</span><span>Mobile Application Security</span><span>OWASP Top 10</span><span>Bug Bounty</span><span>Responsible Disclosure</span><span>Vulnerability Management</span><span>Active Directory Security</span><span>Reverse Engineering</span><span>LLM Red Teaming</span><span>Prompt Injection</span><span>AI Security</span><span>Burp Suite Pro</span><span>Metasploit</span><span>sqlmap</span></div>
                 </div>
-                <div>
-                    <h4 class="font-mono text-cyan-400 mb-4 border-b border-cyan-500/20 pb-1">CLOUD/INFRA</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li>AWS (IAM/S3/CloudTrail)</li>
-                        <li>Azure Security, GCP</li>
-                        <li>Network Security, Endpoint Security</li>
-                        <li>Radio Hacking</li>
-                        <li>Wireshark, Splunk, Microsoft Sentinel</li>
-                        <li>Docker</li>
-                    </ul>
+                <div class="arsenal-card terminal-box p-5 lg:col-span-3" style="--ac: #c084fc">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
+                            <i data-lucide="brain-circuit" class="w-4 h-4"></i> AI / Machine Learning
+                        </h3>
+                        <span class="font-mono text-[10px] text-gray-600">/opt/ai · 24</span>
+                    </div>
+                    <div class="arsenal-chips"><span>Machine Learning</span><span>Deep Learning</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Large Language Models (LLMs)</span><span>LLM Fine-tuning</span><span>QLoRA</span><span>MedGemma</span><span>LangChain</span><span>Multi-Agent Systems</span><span>Model Context Protocol (MCP)</span><span>Claude API</span><span>Computer Vision</span><span>Object Detection</span><span>YOLO</span><span>OpenCV</span><span>Video Segmentation</span><span>Graph Neural Networks (GNNs)</span><span>Transformers</span><span>NLP</span><span>Medical Imaging</span><span>Satellite Imagery</span><span>Big Data Analytics</span></div>
                 </div>
-                <div>
-                    <h4 class="font-mono text-purple-400 mb-4 border-b border-purple-500/20 pb-1">AI/ENGINEERING</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li>Python, C/C++, JavaScript</li>
-                        <li>TensorFlow/PyTorch, LLM/Langchain</li>
-                        <li>QLoRA fine-tuning, MedGemma</li>
-                        <li>Big Data Analytics, SQL/NoSQL</li>
-                        <li>Flutter, Solidity, Bash Scripting</li>
-                        <li>Computer Vision, NLP, GNNs, Transformers</li>
-                        <li>OpenCV, YOLO, Scikit-learn, ReactJS</li>
-                    </ul>
+                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #22d3ee">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
+                            <i data-lucide="cloud" class="w-4 h-4"></i> Cloud &amp; Defense
+                        </h3>
+                        <span class="font-mono text-[10px] text-gray-600">/opt/cloud · 19</span>
+                    </div>
+                    <div class="arsenal-chips"><span>Cloud Security</span><span>AWS</span><span>AWS IAM</span><span>Amazon S3</span><span>AWS CloudTrail</span><span>Amazon CloudWatch</span><span>Amazon Cognito</span><span>Azure Security</span><span>Azure Active Directory</span><span>GCP</span><span>SIEM</span><span>Microsoft Sentinel</span><span>Splunk</span><span>Threat Detection</span><span>Security Monitoring</span><span>Network Security</span><span>Endpoint Security</span><span>Wireshark</span><span>Docker</span></div>
                 </div>
-                <div>
-                    <h4 class="font-mono text-yellow-400 mb-4 border-b border-yellow-500/20 pb-1">HARDWARE/IOT</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li>Firmware Testing, Binwalk</li>
-                        <li>ARM & x86 Assembly</li>
-                        <li>Binary Exploitation, UART, JTAG</li>
-                        <li>IoT Security, CANbus, Modbus</li>
-                    </ul>
+                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #4ade80">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
+                            <i data-lucide="code-2" class="w-4 h-4"></i> Software Engineering
+                        </h3>
+                        <span class="font-mono text-[10px] text-gray-600">/opt/dev · 18</span>
+                    </div>
+                    <div class="arsenal-chips"><span>Python</span><span>C/C++</span><span>JavaScript</span><span>SQL</span><span>NoSQL</span><span>PL/SQL</span><span>Bash</span><span>Linux</span><span>Git</span><span>React</span><span>Node.js / Express</span><span>Flask</span><span>Streamlit</span><span>Flutter</span><span>Firebase</span><span>Solidity</span><span>Hardhat</span><span>Web Scraping</span></div>
+                </div>
+                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #facc15">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
+                            <i data-lucide="cpu" class="w-4 h-4"></i> Hardware &amp; IoT
+                        </h3>
+                        <span class="font-mono text-[10px] text-gray-600">/opt/hw · 16</span>
+                    </div>
+                    <div class="arsenal-chips"><span>Hardware Security</span><span>IoT Security</span><span>Firmware Analysis</span><span>Binwalk</span><span>Binary Exploitation</span><span>ARM Assembly</span><span>x86 Assembly</span><span>UART</span><span>JTAG</span><span>Automotive Security</span><span>CAN Bus</span><span>Modbus</span><span>RF Security</span><span>Software-Defined Radio (SDR)</span><span>HackRF One</span><span>GNU Radio</span></div>
                 </div>
             </div>
         </section>
@@ -413,10 +439,10 @@
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Project: Headless Inc. -->
-                <a href="https://github.com/n16htb0t/headless-inc" target="_blank" class="terminal-box p-6 block group">
+                <a href="https://github.com/n16htb0t/headless-inc" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #fb923c">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="bot" class="text-orange-400"></i>
-                        <span class="text-[10px] font-mono border border-orange-500/30 text-orange-400 px-2 py-0.5 rounded">Dec 2026</span>
+                        <span class="project-date">Dec 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Headless Inc.: Self-Organizing AI Software Company</h3>
                     <dl class="case">
@@ -424,15 +450,15 @@
                         <div class="s"><dt>Solution</dt><dd>Open-source platform that turns a plain-English plan into a self-organizing AI team that builds in parallel, with independent quality checks gating every merge.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>A path to shipping software with AI agents at team scale without lowering review standards.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#Python #Claude #MCP #GitHub</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/n16htb0t/headless-inc ↗</div>
+                    <div class="project-tags"><span>Python</span><span>Claude</span><span>MCP</span><span>GitHub</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/n16htb0t/headless-inc <span aria-hidden="true">↗</span></div>
                 </a>
 
                 <!-- Project: Aparece -->
-                <a href="https://github.com/1n1t6Sh3ll/Aparece" target="_blank" class="terminal-box p-6 block group">
+                <a href="https://github.com/1n1t6Sh3ll/Aparece" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #4ade80">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="store" class="text-green-400"></i>
-                        <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Oct 2026</span>
+                        <span class="project-date">Oct 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Aparece: Making Small Shops Visible to AI Shopping Assistants</h3>
                     <dl class="case">
@@ -440,15 +466,15 @@
                         <div class="s"><dt>Solution</dt><dd>Built in 24 hours: a grid of AI agents on a custom orchestration layer that audits product pages the way an AI assistant reads them, and fact-checks every AI-written fix.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Keeps small merchants discoverable as shopping moves to AI assistants, without trusting unchecked AI edits.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#AIAgents #Orchestration #Hackathon</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/Aparece ↗</div>
+                    <div class="project-tags"><span>AI Agents</span><span>Orchestration</span><span>Hackathon</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/1n1t6Sh3ll/Aparece <span aria-hidden="true">↗</span></div>
                 </a>
 
                 <!-- Project: CryptoCredit Bank -->
-                <a href="https://github.com/1n1t6Sh3ll/SeniorProject" target="_blank" class="terminal-box p-6 block group">
+                <a href="https://github.com/1n1t6Sh3ll/SeniorProject" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #22d3ee">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="landmark" class="text-cyan-400"></i>
-                        <span class="text-[10px] font-mono border border-cyan-500/30 text-cyan-400 px-2 py-0.5 rounded">Spring 2026</span>
+                        <span class="project-date">Spring 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">CryptoCredit Bank: Full-Stack DeFi Credit Protocol (Senior Project)</h3>
                     <dl class="case">
@@ -456,16 +482,16 @@
                         <div class="s"><dt>Solution</dt><dd>Full-stack lending protocol with collateralized borrowing, credit scoring and automated liquidation: Solidity contracts, React front end, Docker deployment on Ethereum Sepolia.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>End-to-end ownership of a financial product, from smart-contract risk controls to a deployed user-facing app.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#Solidity #Hardhat #React #Express</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/SeniorProject ↗</div>
+                    <div class="project-tags"><span>Solidity</span><span>Hardhat</span><span>React</span><span>Express</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/1n1t6Sh3ll/SeniorProject <span aria-hidden="true">↗</span></div>
                 </a>
 
                 <!-- Project 1: LLM Security Evaluation -->
                  <!-- Project 3: A Meta-Analysis on Early Detection of Skin Cancer using Graph Neural Networks. -->
-    <a href="https://github.com/1n1t6Sh3ll/Baseball_Project" target="_blank" class="terminal-box p-6 block group">
+    <a href="https://github.com/1n1t6Sh3ll/Baseball_Project" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #60a5fa">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="trophy" class="text-blue-400"></i>
-                        <span class="text-[10px] font-mono border border-blue-500/30 text-blue-400 px-2 py-0.5 rounded">Fall 2025</span>
+                        <span class="project-date">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">MLB MVP Prediction Using Machine Learning and Big Data Analytics</h3>
                     <dl class="case">
@@ -473,15 +499,15 @@
                         <div class="s"><dt>Solution</dt><dd>Flask web app that scrapes season stats and compares regression and ensemble models (Ridge/Lasso, Random Forest, Gradient Boosting) with cross-validation.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>A reusable scrape, model, validate and serve pipeline for any forecasting problem built on public data.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#ML #Scikit-Learn #Baseball</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/Baseball_Project ↗</div>
+                    <div class="project-tags"><span>Machine Learning</span><span>Scikit-learn</span><span>Baseball</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/1n1t6Sh3ll/Baseball_Project <span aria-hidden="true">↗</span></div>
                 </a>
                 
                 
-                <div class="terminal-box p-6 block group">
+                <div class="project-card terminal-box p-6 group" style="--pc: #c084fc">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="file-code" class="text-purple-400"></i>
-                        <span class="text-[10px] font-mono border border-purple-500/30 text-purple-400 px-2 py-0.5 rounded">Fall 2025</span>
+                        <span class="project-date">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Comparative Security Evaluation: Human vs. LLM Applications</h3>
                     <dl class="case">
@@ -489,13 +515,13 @@
                         <div class="s"><dt>Solution</dt><dd>Independent study measuring vulnerability density in human-written vs. LLM-generated applications, and building security benchmarks to compare them.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Evidence engineering leaders can use to set review and security policy for AI-assisted development.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#LLMSecurity #CodeAnalysis</div>
+                    <div class="project-tags"><span>LLM Security</span><span>Code Analysis</span></div>
                 </div>
                 
-                <div class="terminal-box p-6 block group">
+                <div class="project-card terminal-box p-6 group" style="--pc: #f472b6">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="database" class="text-pink-400"></i>
-                        <span class="text-[10px] font-mono border border-yellow-500/30 text-pink-400 px-2 py-0.5 rounded">Fall 2025</span>
+                        <span class="project-date">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">EasyTUS: Efficient Table Union Search (CSCI 3331)</h3>
                     <dl class="case">
@@ -503,13 +529,13 @@
                         <div class="s"><dt>Solution</dt><dd>Reviewed the EasyTUS research paper and built a proof of concept demonstrating fuzzy table matching.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Faster data discovery: analysts spend less time hunting for datasets and more time using them.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#PL/SQL #AdvanceDatabases #ReviewPresentation </div>
+                    <div class="project-tags"><span>PL/SQL</span><span>Advanced Databases</span><span>Paper Review</span></div>
                 </div>
 <!-- Project 5: Smart Agriculture System (ML) -->
-                <a href="https://github.com/n16htb0t/Ml-Project-Agrimart" target="_blank" class="terminal-box p-6 block group">
+                <a href="https://github.com/n16htb0t/Ml-Project-Agrimart" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #a3e635">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="sprout" class="text-lime-400"></i>
-                        <span class="text-[10px] font-mono border border-lime-500/30 text-lime-400 px-2 py-0.5 rounded">Spring 2025</span>
+                        <span class="project-date">Spring 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Smart Agriculture Platform: ML</h3>
                     <dl class="case">
@@ -517,14 +543,14 @@
                         <div class="s"><dt>Solution</dt><dd>ML platform recommending crops and fertilizer (Random Forest, Decision Tree) from sensor, weather and price-trend data.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Data-backed planting decisions that help protect yield and farm income.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#Scikit-Learn #IoT Sensors</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/n16htb0t/Ml-Project-Agrimart ↗</div>
+                    <div class="project-tags"><span>Scikit-learn</span><span>IoT Sensors</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/n16htb0t/Ml-Project-Agrimart <span aria-hidden="true">↗</span></div>
                 </a>
                 <!-- Project 2: Embedded Security with AI -->
-                <div class="terminal-box p-6 block group">
+                <div class="project-card terminal-box p-6 group" style="--pc: #facc15">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="cpu" class="text-yellow-400"></i>
-                        <span class="text-[10px] font-mono border border-yellow-500/30 text-yellow-400 px-2 py-0.5 rounded">Jun 2024</span>
+                        <span class="project-date">Jun 2024</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Embedded Security with AI using StreamLit</h3>
                     <dl class="case">
@@ -532,14 +558,14 @@
                         <div class="s"><dt>Solution</dt><dd>Streamlit tool that uses YOLO and LLMs to analyze hardware datasheets and FCC ID information automatically.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Cuts the reconnaissance phase of hardware pentests, so testers reach the real testing sooner.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#HardwareSecurity #YOLO #Python</div>
+                    <div class="project-tags"><span>Hardware Security</span><span>YOLO</span><span>Python</span></div>
                 </div>
 
 
-                <div class="terminal-box p-6 block group">
+                <div class="project-card terminal-box p-6 group" style="--pc: #c084fc">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="Radio" class="text-purple-400"></i>
-                        <span class="text-[10px] font-mono border border-blue-500/30 text-purple-400 px-2 py-0.5 rounded">Fall 2023</span>
+                        <span class="project-date">Fall 2023</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Signals in the Wild: Exploring RF Systems using HackRF One</h3>
                     <dl class="case">
@@ -547,14 +573,14 @@
                         <div class="s"><dt>Solution</dt><dd>Live demo with HackRF One, GNU Radio and Python: ADS-B aircraft tracking, RF signal decoding and replay attacks on low-frequency devices.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Made an abstract risk concrete, showing why connected devices need RF-level security testing.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#RadioFrequency #SDRs #FlightTracker</div>
+                    <div class="project-tags"><span>RF Security</span><span>SDR</span><span>ADS-B</span></div>
                 </div>
                 
                 <!-- Project 4: Teen Sage Mobile App -->
-                <a href="https://github.com/1n1t6Sh3ll/TeenSage/" target="_blank" class="terminal-box p-6 block group">
+                <a href="https://github.com/1n1t6Sh3ll/TeenSage/" target="_blank" class="project-card terminal-box p-6 group" style="--pc: #4ade80">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="smartphone" class="text-green-400"></i>
-                        <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Dec 2022</span>
+                        <span class="project-date">Dec 2022</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Teen Sage (Mobile Application)</h3>
                     <dl class="case">
@@ -562,8 +588,8 @@
                         <div class="s"><dt>Solution</dt><dd>Flutter mobile app backed by Firebase and Google Cloud, delivering that content in a format built for teens.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Reaches young users on the device they already use, for topics they may not raise in person.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#Flutter #GCP #Firebase</div>
-                    <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/TeenSage ↗</div>
+                    <div class="project-tags"><span>Flutter</span><span>GCP</span><span>Firebase</span></div>
+                    <div class="project-link"><i data-lucide="github" class="w-3.5 h-3.5"></i> github.com/1n1t6Sh3ll/TeenSage <span aria-hidden="true">↗</span></div>
                 </a>
 
                 
@@ -572,10 +598,10 @@
                 
                 
 
-                <div class="terminal-box p-6 block group">
+                <div class="project-card terminal-box p-6 group" style="--pc: #4ade80">
                     <div class="flex justify-between items-start mb-4">
                         <i data-lucide="Car" class="text-green-400"></i>
-                        <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Dec 2020</span>
+                        <span class="project-date">Dec 2020</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Facial Landmark & Object Detection (Hackathon Project)</h3>
                     <dl class="case">
@@ -583,7 +609,7 @@
                         <div class="s"><dt>Solution</dt><dd>Recreated a TensorFlow.js project from a tutorial: real-time facial landmark detection, &ldquo;Miss Happening&rdquo; capture and object recognition, demoed at a hackathon.</dd></div>
                         <div class="i"><dt>Business Impact</dt><dd>Showed that useful vision features can run on an ordinary laptop webcam, lowering the cost of trying them.</dd></div>
                     </dl>
-                    <div class="text-xs font-mono text-gray-600">#OpenCV #tensorflow</div>
+                    <div class="project-tags"><span>OpenCV</span><span>TensorFlow.js</span></div>
                 </div>
             </div>
         </section>
