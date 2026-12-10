@@ -139,11 +139,6 @@
         .case .s { --cc: #4ade80; }
         .case .i { --cc: #facc15; }
         .case .i dd { color: #e5e7eb; }
-        /* Neural Arsenal */
-        .arsenal-card { border-top: 2px solid var(--ac); }
-        .arsenal-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-        .arsenal-chips span { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #d1d5db; border: 1px solid color-mix(in srgb, var(--ac) 35%, transparent); background: color-mix(in srgb, var(--ac) 7%, transparent); padding: 3px 9px; border-radius: 4px; transition: color .15s, border-color .15s, background .15s; }
-        .arsenal-chips span:hover { color: var(--ac); border-color: var(--ac); background: color-mix(in srgb, var(--ac) 14%, transparent); }
         /* Project cards */
         .project-card { display: flex; flex-direction: column; border-top: 2px solid var(--pc); transition: transform .2s, border-color .2s, box-shadow .2s; }
         .project-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--pc) 45%, transparent); }
@@ -380,52 +375,58 @@
                 <span class="font-mono text-xs text-gray-500 hidden md:block">/etc/skills</span>
             </div>
 
-            <p class="text-gray-400 text-sm mb-6 max-w-3xl">Offensive security engineer and AI researcher: penetration testing, cloud security and LLM red teaming, plus machine learning research in computer vision and medical AI.</p>
-            <div class="grid md:grid-cols-2 lg:grid-cols-6 gap-5">
-                <div class="arsenal-card terminal-box p-5 lg:col-span-3" style="--ac: #f87171">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
-                            <i data-lucide="crosshair" class="w-4 h-4"></i> Offensive Security
-                        </h3>
-                        <span class="font-mono text-[10px] text-gray-600">/opt/offensive · 17</span>
-                    </div>
-                    <div class="arsenal-chips"><span>Penetration Testing</span><span>VAPT</span><span>Vulnerability Assessment</span><span>Web Application Security</span><span>Mobile Application Security</span><span>OWASP Top 10</span><span>Bug Bounty</span><span>Responsible Disclosure</span><span>Vulnerability Management</span><span>Active Directory Security</span><span>Reverse Engineering</span><span>LLM Red Teaming</span><span>Prompt Injection</span><span>AI Security</span><span>Burp Suite Pro</span><span>Metasploit</span><span>sqlmap</span></div>
+            <div class="grid md:grid-cols-4 gap-8 text-sm">
+                <div>
+                    <h4 class="font-mono text-red-400 mb-4 border-b border-red-500/20 pb-1">OFFENSIVE</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Penetration Testing, VAPT</li>
+                        <li>Web & Mobile Application Security, OWASP Top 10</li>
+                        <li>Vulnerability Assessment &amp; Management</li>
+                        <li>Bug Bounty, Responsible Disclosure</li>
+                        <li>Active Directory Security</li>
+                        <li>Burp Suite Pro, Metasploit, sqlmap</li>
+                        <li>LLM Red Teaming, Prompt Injection, AI Security</li>
+                        <li>Reverse Engineering</li>
+                    </ul>
                 </div>
-                <div class="arsenal-card terminal-box p-5 lg:col-span-3" style="--ac: #c084fc">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
-                            <i data-lucide="brain-circuit" class="w-4 h-4"></i> AI / Machine Learning
-                        </h3>
-                        <span class="font-mono text-[10px] text-gray-600">/opt/ai · 24</span>
-                    </div>
-                    <div class="arsenal-chips"><span>Machine Learning</span><span>Deep Learning</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Large Language Models (LLMs)</span><span>LLM Fine-tuning</span><span>QLoRA</span><span>MedGemma</span><span>LangChain</span><span>Multi-Agent Systems</span><span>Model Context Protocol (MCP)</span><span>Claude API</span><span>Computer Vision</span><span>Object Detection</span><span>YOLO</span><span>OpenCV</span><span>Video Segmentation</span><span>Graph Neural Networks (GNNs)</span><span>Transformers</span><span>NLP</span><span>Medical Imaging</span><span>Satellite Imagery</span><span>Big Data Analytics</span></div>
+                <div>
+                    <h4 class="font-mono text-cyan-400 mb-4 border-b border-cyan-500/20 pb-1">CLOUD/INFRA</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Cloud Security: AWS (IAM, S3, CloudTrail, CloudWatch, Cognito)</li>
+                        <li>Azure Security, Azure Active Directory, GCP</li>
+                        <li>SIEM: Microsoft Sentinel, Splunk</li>
+                        <li>Threat Detection, Security Monitoring</li>
+                        <li>Network Security, Endpoint Security</li>
+                        <li>Wireshark, Docker, Linux</li>
+                    </ul>
                 </div>
-                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #22d3ee">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
-                            <i data-lucide="cloud" class="w-4 h-4"></i> Cloud &amp; Defense
-                        </h3>
-                        <span class="font-mono text-[10px] text-gray-600">/opt/cloud · 19</span>
-                    </div>
-                    <div class="arsenal-chips"><span>Cloud Security</span><span>AWS</span><span>AWS IAM</span><span>Amazon S3</span><span>AWS CloudTrail</span><span>Amazon CloudWatch</span><span>Amazon Cognito</span><span>Azure Security</span><span>Azure Active Directory</span><span>GCP</span><span>SIEM</span><span>Microsoft Sentinel</span><span>Splunk</span><span>Threat Detection</span><span>Security Monitoring</span><span>Network Security</span><span>Endpoint Security</span><span>Wireshark</span><span>Docker</span></div>
+                <div>
+                    <h4 class="font-mono text-purple-400 mb-4 border-b border-purple-500/20 pb-1">AI/ENGINEERING</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Machine Learning, Deep Learning</li>
+                        <li>PyTorch, TensorFlow, Scikit-learn</li>
+                        <li>Large Language Models (LLMs), LangChain, Claude API</li>
+                        <li>LLM Fine-tuning (QLoRA), MedGemma</li>
+                        <li>Multi-Agent Systems, Model Context Protocol (MCP)</li>
+                        <li>Computer Vision, Object Detection, YOLO, OpenCV</li>
+                        <li>Video Segmentation, Medical Imaging, Satellite Imagery</li>
+                        <li>Graph Neural Networks (GNNs), Transformers, NLP</li>
+                        <li>Python, C/C++, JavaScript, SQL/NoSQL, PL/SQL, Bash</li>
+                        <li>React, Node.js/Express, Flask, Streamlit, Flutter, Firebase</li>
+                        <li>Solidity, Hardhat, Git, Big Data Analytics</li>
+                    </ul>
                 </div>
-                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #4ade80">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
-                            <i data-lucide="code-2" class="w-4 h-4"></i> Software Engineering
-                        </h3>
-                        <span class="font-mono text-[10px] text-gray-600">/opt/dev · 18</span>
-                    </div>
-                    <div class="arsenal-chips"><span>Python</span><span>C/C++</span><span>JavaScript</span><span>SQL</span><span>NoSQL</span><span>PL/SQL</span><span>Bash</span><span>Linux</span><span>Git</span><span>React</span><span>Node.js / Express</span><span>Flask</span><span>Streamlit</span><span>Flutter</span><span>Firebase</span><span>Solidity</span><span>Hardhat</span><span>Web Scraping</span></div>
-                </div>
-                <div class="arsenal-card terminal-box p-5 lg:col-span-2" style="--ac: #facc15">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="flex items-center gap-2 font-mono text-sm font-bold uppercase tracking-wider" style="color: var(--ac)">
-                            <i data-lucide="cpu" class="w-4 h-4"></i> Hardware &amp; IoT
-                        </h3>
-                        <span class="font-mono text-[10px] text-gray-600">/opt/hw · 16</span>
-                    </div>
-                    <div class="arsenal-chips"><span>Hardware Security</span><span>IoT Security</span><span>Firmware Analysis</span><span>Binwalk</span><span>Binary Exploitation</span><span>ARM Assembly</span><span>x86 Assembly</span><span>UART</span><span>JTAG</span><span>Automotive Security</span><span>CAN Bus</span><span>Modbus</span><span>RF Security</span><span>Software-Defined Radio (SDR)</span><span>HackRF One</span><span>GNU Radio</span></div>
+                <div>
+                    <h4 class="font-mono text-yellow-400 mb-4 border-b border-yellow-500/20 pb-1">HARDWARE/IOT</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Hardware Security, IoT Security</li>
+                        <li>Firmware Analysis, Binwalk</li>
+                        <li>ARM &amp; x86 Assembly, Binary Exploitation</li>
+                        <li>UART, JTAG</li>
+                        <li>Automotive Security, CAN Bus, Modbus</li>
+                        <li>RF Security, Software-Defined Radio (SDR)</li>
+                        <li>HackRF One, GNU Radio</li>
+                    </ul>
                 </div>
             </div>
         </section>
