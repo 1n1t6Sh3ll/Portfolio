@@ -122,6 +122,15 @@
             background: rgba(40, 40, 60, 0.4);
             border-color: #8b5cf6; /* Violet/Purple */
         }
+        /* Project cards: Challenge / Solution / Business Impact */
+        .case { margin-bottom: 16px; display: grid; gap: 10px; }
+        .case > div { border-left: 2px solid var(--cc); padding-left: 10px; }
+        .case dt { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cc); margin-bottom: 2px; }
+        .case dd { font-size: 13px; line-height: 1.45; color: #9ca3af; }
+        .case .c { --cc: #f87171; }
+        .case .s { --cc: #4ade80; }
+        .case .i { --cc: #facc15; }
+        .case .i dd { color: #e5e7eb; }
     </style>
 </head>
 <body class="antialiased relative">
@@ -159,7 +168,7 @@
             <p class="font-mono text-green-500 text-sm mb-4">
                 > INITIALIZING SECURE SESSION... <span class="text-white">OK</span>
             </p>
-            <h1 class="text-5xl md:text-7xl font-bold text-white tracking-tighter mb-6">
+            <h1 class="text-4xl md:text-6xl font-bold text-white tracking-tighter mb-6">
                 Daksh Khurana
             </h1>
             <div class="text-xl md:text-2xl text-gray-400 font-light max-w-2xl leading-relaxed">
@@ -410,7 +419,11 @@
                         <span class="text-[10px] font-mono border border-orange-500/30 text-orange-400 px-2 py-0.5 rounded">Dec 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Headless Inc.: Self-Organizing AI Software Company</h3>
-                    <p class="text-sm text-gray-400 mb-4">Built an open-source multi-agent platform that turns a plain-English plan into a self-organizing AI team that builds in parallel and passes independent quality checks before merging.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Several AI coding agents working on one codebase create conflicts, duplicated work and unreviewed merges.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Open-source platform that turns a plain-English plan into a self-organizing AI team that builds in parallel, with independent quality checks gating every merge.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>A path to shipping software with AI agents at team scale without lowering review standards.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#Python #Claude #MCP #GitHub</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/n16htb0t/headless-inc ↗</div>
                 </a>
@@ -422,7 +435,11 @@
                         <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Oct 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Aparece: Making Small Shops Visible to AI Shopping Assistants</h3>
-                    <p class="text-sm text-gray-400 mb-4">Built in a 24-hour hackathon with a grid of AI agents and a custom orchestration layer; shows small shops how AI shopping assistants read their product pages and fact-checks AI-written fixes and recommendations.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>AI shopping assistants increasingly decide which products buyers see, and small shops can't tell how those assistants read their pages.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Built in 24 hours: a grid of AI agents on a custom orchestration layer that audits product pages the way an AI assistant reads them, and fact-checks every AI-written fix.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Keeps small merchants discoverable as shopping moves to AI assistants, without trusting unchecked AI edits.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#AIAgents #Orchestration #Hackathon</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/Aparece ↗</div>
                 </a>
@@ -434,7 +451,11 @@
                         <span class="text-[10px] font-mono border border-cyan-500/30 text-cyan-400 px-2 py-0.5 rounded">Spring 2026</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">CryptoCredit Bank: Full-Stack DeFi Credit Protocol (Senior Project)</h3>
-                    <p class="text-sm text-gray-400 mb-4">Decentralized lending platform with collateralized borrowing, credit scoring, and liquidation mechanisms; deployed with Docker on the Ethereum Sepolia testnet.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Decentralized lending needs the safeguards banks get from credit checks and risk teams, enforced in code instead.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Full-stack lending protocol with collateralized borrowing, credit scoring and automated liquidation: Solidity contracts, React front end, Docker deployment on Ethereum Sepolia.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>End-to-end ownership of a financial product, from smart-contract risk controls to a deployed user-facing app.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#Solidity #Hardhat #React #Express</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/SeniorProject ↗</div>
                 </a>
@@ -447,8 +468,12 @@
                         <span class="text-[10px] font-mono border border-blue-500/30 text-blue-400 px-2 py-0.5 rounded">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">MLB MVP Prediction Using Machine Learning and Big Data Analytics</h3>
-                    <p class="text-sm text-gray-400 mb-4">Built a data-driven web application to predict MLB MVP outcomes using Python, Flask, scikit-learn, and web scraping (BeautifulSoup), applying regression and ensemble models including Linear Regression, Ridge/Lasso, Random Forest, Gradient Boosting, and cross-validation for performance evaluation.</p>
-                    <div class="text-xs font-mono text-gray-600">#ML #Scikit-Learn #BasketBall</div>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>MVP voting is subjective, and fans, media and teams have no data-driven read on who is likely to win.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Flask web app that scrapes season stats and compares regression and ensemble models (Ridge/Lasso, Random Forest, Gradient Boosting) with cross-validation.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>A reusable scrape, model, validate and serve pipeline for any forecasting problem built on public data.</dd></div>
+                    </dl>
+                    <div class="text-xs font-mono text-gray-600">#ML #Scikit-Learn #Baseball</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/Baseball_Project ↗</div>
                 </a>
                 
@@ -459,7 +484,11 @@
                         <span class="text-[10px] font-mono border border-purple-500/30 text-purple-400 px-2 py-0.5 rounded">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Comparative Security Evaluation: Human vs. LLM Applications</h3>
-                    <p class="text-sm text-gray-400 mb-4">Independent study comparing vulnerability density in human-written vs. LLM-generated code. Developing security benchmarks.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Teams ship more AI-generated code every month, with little evidence on whether it is more or less secure than human-written code.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Independent study measuring vulnerability density in human-written vs. LLM-generated applications, and building security benchmarks to compare them.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Evidence engineering leaders can use to set review and security policy for AI-assisted development.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#LLMSecurity #CodeAnalysis</div>
                 </div>
                 
@@ -469,7 +498,11 @@
                         <span class="text-[10px] font-mono border border-yellow-500/30 text-pink-400 px-2 py-0.5 rounded">Fall 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">EasyTUS: Efficient Table Union Search (CSCI 3331)</h3>
-                    <p class="text-sm text-gray-400 mb-4">Reviewed and analyzed the EasyTUS research paper and implemented a PoC demonstrating fuzzy table-matching.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Finding tables that can be combined across a large data lake is slow and mostly manual.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Reviewed the EasyTUS research paper and built a proof of concept demonstrating fuzzy table matching.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Faster data discovery: analysts spend less time hunting for datasets and more time using them.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#PL/SQL #AdvanceDatabases #ReviewPresentation </div>
                 </div>
 <!-- Project 5: Smart Agriculture System (ML) -->
@@ -479,7 +512,11 @@
                         <span class="text-[10px] font-mono border border-lime-500/30 text-lime-400 px-2 py-0.5 rounded">Spring 2025</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Smart Agriculture Platform: ML</h3>
-                    <p class="text-sm text-gray-400 mb-4">AI-driven farming system with crop/fertilizer recommendations (Random Forest, Decision Tree) integrating weather and price trends.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Small farmers choose crops and fertilizer with little data, exposed to weather and market-price swings.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>ML platform recommending crops and fertilizer (Random Forest, Decision Tree) from sensor, weather and price-trend data.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Data-backed planting decisions that help protect yield and farm income.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#Scikit-Learn #IoT Sensors</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/n16htb0t/Ml-Project-Agrimart ↗</div>
                 </a>
@@ -490,7 +527,11 @@
                         <span class="text-[10px] font-mono border border-yellow-500/30 text-yellow-400 px-2 py-0.5 rounded">Jun 2024</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Embedded Security with AI using StreamLit</h3>
-                    <p class="text-sm text-gray-400 mb-4">Automated recon tool using YOLO and LLMs to analyze hardware datasheets and FCCID information.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Hardware security assessments start with hours of manually reading datasheets and FCC ID filings.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Streamlit tool that uses YOLO and LLMs to analyze hardware datasheets and FCC ID information automatically.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Cuts the reconnaissance phase of hardware pentests, so testers reach the real testing sooner.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#HardwareSecurity #YOLO #Python</div>
                 </div>
 
@@ -501,7 +542,11 @@
                         <span class="text-[10px] font-mono border border-blue-500/30 text-purple-400 px-2 py-0.5 rounded">Fall 2023</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Signals in the Wild: Exploring RF Systems using HackRF One</h3>
-                    <p class="text-sm text-gray-400 mb-4">Developed and delivered a live demo showcasing ADS-B aircraft tracking, RF signal decoding, and replay attacks on low-frequency devices using HackRF One, GNU Radio, and Python.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Wireless and RF attack surfaces are invisible to most people, including many security teams.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Live demo with HackRF One, GNU Radio and Python: ADS-B aircraft tracking, RF signal decoding and replay attacks on low-frequency devices.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Made an abstract risk concrete, showing why connected devices need RF-level security testing.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#RadioFrequency #SDRs #FlightTracker</div>
                 </div>
                 
@@ -512,7 +557,11 @@
                         <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Dec 2022</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Teen Sage (Mobile Application)</h3>
-                    <p class="text-sm text-gray-400 mb-4">Developed a mobile application focused on adolescent mental health and sex education.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Teenagers often have no trusted, approachable place to learn about mental health and sex education.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Flutter mobile app backed by Firebase and Google Cloud, delivering that content in a format built for teens.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Reaches young users on the device they already use, for topics they may not raise in person.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#Flutter #GCP #Firebase</div>
                     <div class="mt-3 text-xs font-mono text-green-400 group-hover:underline">github.com/1n1t6Sh3ll/TeenSage ↗</div>
                 </a>
@@ -529,7 +578,11 @@
                         <span class="text-[10px] font-mono border border-green-500/30 text-green-400 px-2 py-0.5 rounded">Dec 2020</span>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Facial Landmark & Object Detection (Hackathon Project)</h3>
-                    <p class="text-sm text-gray-400 mb-4">Recreated a TensorFlow.js project from a YouTube tutorial featuring real-time facial landmark detection, “Miss Happening” capture, and object recognition; showcased at a hackathon to demonstrate practical computer vision applications.</p>
+                    <dl class="case">
+                        <div class="c"><dt>Challenge</dt><dd>Show what real-time computer vision can do in a browser, with no special hardware.</dd></div>
+                        <div class="s"><dt>Solution</dt><dd>Recreated a TensorFlow.js project from a tutorial: real-time facial landmark detection, &ldquo;Miss Happening&rdquo; capture and object recognition, demoed at a hackathon.</dd></div>
+                        <div class="i"><dt>Business Impact</dt><dd>Showed that useful vision features can run on an ordinary laptop webcam, lowering the cost of trying them.</dd></div>
+                    </dl>
                     <div class="text-xs font-mono text-gray-600">#OpenCV #tensorflow</div>
                 </div>
             </div>
